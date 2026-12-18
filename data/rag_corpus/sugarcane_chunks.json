@@ -1,0 +1,182 @@
+[
+  {
+    "chunk_id": 0,
+    "disease": "Red Rot",
+    "title": "TNAU: Sugarcane Red Rot Symptoms and Field Identification",
+    "text": "TNAU: Sugarcane Red Rot Symptoms and Field Identification\nDisease: Red Rot\nDetails: Red Rot is known as the 'Cancer of Sugarcane'. The first visual symptom appears on the 3rd or 4th leaf from the top. The leaf loses its normal green lustre and starts withering from tip to base along leaf margins. On the leaf blade and midrib, dark red lesions develop with characteristic white spots or transverse bands running across the lesion. When the stalk is split longitudinally, the internal pith exhibits blood-red discoloration interspersed with diagnostic white transverse patches and alcoholic sour odor due to fermentation.\nDiagnostic Symptoms: Withering of upper leaf whorl from margin inwards; Red lesions on midrib with diagnostic white centers/bands; Internal stalk reddening with alternating white patches; Sour alcoholic fermentation odor in split canes",
+    "source": "TNAU Agritech Portal (Crop Protection - Sugarcane Diseases)",
+    "source_url": "https://www.agritech.tnau.ac.in/crop_protection/sugarcane_diseases/sugarcane_d1.html",
+    "type": "symptom_description"
+  },
+  {
+    "chunk_id": 1,
+    "disease": "Red Rot",
+    "title": "Red Rot - Comprehensive Agronomic Management & Chemical Dosages",
+    "text": "Management and Treatment Protocols for Red Rot:\nCultural Control: Use certified disease-free setts from approved nurseries. Practice crop rotation with paddy or green manure crops for 2-3 years. Deep ploughing and roguing of infected clumps.\nChemical Spray / Sett Treatment: Treat setts with Carbendazim 0.1% (1g per litre of water) for 15 minutes before planting or dip in Thiophanate methyl (1g/L).\nBiological Control: Soil application of Trichoderma viride or Trichoderma harzianum at 2.5 kg/ha mixed with 250 kg FYM or press mud at the time of planting.\nRecommended Resistant Varieties: Cultivate resistant varieties recommended by TNAU/SBI: Co 86032, Co 0212, Co 06022, Co 09004. Avoid highly susceptible cultivars like CoC 671 and Co 6304 in endemic areas.",
+    "source": "TNAU Agritech Portal (Crop Protection - Sugarcane Diseases)",
+    "source_url": "https://www.agritech.tnau.ac.in/crop_protection/sugarcane_diseases/sugarcane_d1.html",
+    "type": "treatment_guidelines"
+  },
+  {
+    "chunk_id": 2,
+    "disease": "Rust",
+    "title": "TNAU: Sugarcane Rust Biology, Symptoms and Chemical Control",
+    "text": "TNAU: Sugarcane Rust Biology, Symptoms and Chemical Control\nDisease: Rust\nDetails: Sugarcane Rust caused by Puccinia melanocephala manifests initially as minute, elongated chlorotic or yellowish flecks on both surfaces of young leaves, especially near the leaf tip and margins. The flecks enlarge, turn brown to reddish-brown, and rupture the epidermal layer to produce powdery uredinial pustules. Severe infection causes premature leaf desiccation, giving the entire crop a burnt or scorched appearance. Cool, humid weather (15°C - 25°C) and heavy dew foster rapid spore germination and secondary spread.\nDiagnostic Symptoms: Small yellowish elongated flecks on both leaf surfaces; Brownish-orange raised pustules bursting with powdery spores; Necrotic leaf tips leading to premature foliage scorching; Reduced photosynthesis and diminished cane diameter",
+    "source": "TNAU Agritech Portal - Sugarcane Rust Management",
+    "source_url": "https://www.agritech.tnau.ac.in/crop_protection/sugarcane_diseases/sugarcane_d3.html",
+    "type": "symptom_description"
+  },
+  {
+    "chunk_id": 3,
+    "disease": "Rust",
+    "title": "Rust - Comprehensive Agronomic Management & Chemical Dosages",
+    "text": "Management and Treatment Protocols for Rust:\nCultural Control: Avoid excessive nitrogen application which promotes succulent vulnerable foliage. Maintain proper field drainage and plant at wider row spacing for airflow.\nChemical Spray / Sett Treatment: Foliar spray of Mancozeb 75% WP @ 2.0 g/litre (1 kg/acre) or Copper oxychloride @ 2.5 g/litre upon first appearance of pustules. Repeat at 15-day intervals if cool humid weather persists. In severe cases, spray Propiconazole 25% EC @ 1.0 ml/litre.\nBiological Control: Foliar application of Pseudomonas fluorescens (Pf1) @ 2.5 kg/ha or Bacillus subtilis.\nRecommended Resistant Varieties: Co 86032, Co 94008, Co 2001-13. Discard susceptible varieties in high-altitude or sub-humid river valleys.",
+    "source": "TNAU Agritech Portal - Sugarcane Rust Management",
+    "source_url": "https://www.agritech.tnau.ac.in/crop_protection/sugarcane_diseases/sugarcane_d3.html",
+    "type": "treatment_guidelines"
+  },
+  {
+    "chunk_id": 4,
+    "disease": "Mosaic",
+    "title": "TNAU: Sugarcane Mosaic Virus Symptoms, Vector Transmission and Roguing",
+    "text": "TNAU: Sugarcane Mosaic Virus Symptoms, Vector Transmission and Roguing\nDisease: Mosaic\nDetails: Sugarcane Mosaic is a potyvirus characterized by contrasting pattern of dark green islands on a paler green or yellowish background across the leaf blade. Symptoms are most conspicuous on young rapidly growing leaves. In severe strains, continuous pale chlorotic streaks run parallel to the midrib, occasionally accompanied by leaf sheath necrosis and stunted stalk internodes. The virus is non-persistently transmitted by aphid vectors notably Rhopalosiphum maidis and Melanaphis sacchari, as well as mechanical cutting knives during harvest.\nDiagnostic Symptoms: Mottled pattern of dark green patches on pale chlorotic background; Elongated chlorotic stripes parallel to leaf midrib; Severe stunting in susceptible varieties under early infection; Shortened internodes and thin cane girth",
+    "source": "TNAU Agritech Portal - Sugarcane Mosaic Management",
+    "source_url": "https://www.agritech.tnau.ac.in/crop_protection/sugarcane_diseases/sugarcane_d4.html",
+    "type": "symptom_description"
+  },
+  {
+    "chunk_id": 5,
+    "disease": "Mosaic",
+    "title": "Mosaic - Comprehensive Agronomic Management & Chemical Dosages",
+    "text": "Management and Treatment Protocols for Mosaic:\nCultural Control: Plant disease-free setts derived from meristem tissue culture. Systematic roguing and destruction of infected clumps in the first 45-60 days after planting. Disinfect harvest knives with 5% Lysol or Trisodium phosphate.\nChemical Spray / Sett Treatment: No direct viricide. Control aphid vectors by spraying Imidacloprid 17.8% SL @ 0.3 ml/litre or Methyl demeton 25% EC @ 2 ml/litre if vector population exceeds threshold.\nBiological Control: Conserve coccinellid predators and chrysoperla predators that feed on sugarcane aphids.\nRecommended Resistant Varieties: Grow tolerant varieties like Co 86032 and Co 0218. Avoid Co 740 in aphid-prone tracts.",
+    "source": "TNAU Agritech Portal - Sugarcane Mosaic Management",
+    "source_url": "https://www.agritech.tnau.ac.in/crop_protection/sugarcane_diseases/sugarcane_d4.html",
+    "type": "treatment_guidelines"
+  },
+  {
+    "chunk_id": 6,
+    "disease": "Yellow Leaf Disease",
+    "title": "TNAU: Yellow Leaf Disease (YLD) Midrib Discoloration and Control",
+    "text": "TNAU: Yellow Leaf Disease (YLD) Midrib Discoloration and Control\nDisease: Yellow Leaf Disease\nDetails: Yellow Leaf Disease is one of the most widespread viral problems in modern sugarcane production. The hallmark symptom is intense yellowing of the central leaf midrib on the lower surface of the 3rd to 5th leaves from the spindle top. The yellow coloration gradually spreads into the laminar tissue. In late stages, reddish discoloration or necrosis occurs on the midrib and leaf lamina from apex downwards. Cane stalks become hard, brittle, with severe reduction in juice yield and sucrose recovery by 20% to 40%.\nDiagnostic Symptoms: Intense yellowing along lower surface of midrib on 3rd-5th leaves; Lateral spread of chlorosis across leaf blade; Terminal necrosis of upper whorls in ratoon crops; Stunting, shortened internodes, and loss of cane weight",
+    "source": "TNAU Agritech Portal - Sugarcane Yellow Leaf Disease",
+    "source_url": "https://www.agritech.tnau.ac.in/crop_protection/sugarcane_diseases/sugarcane_d4.html",
+    "type": "symptom_description"
+  },
+  {
+    "chunk_id": 7,
+    "disease": "Yellow Leaf Disease",
+    "title": "Yellow Leaf Disease - Comprehensive Agronomic Management & Chemical Dosages",
+    "text": "Management and Treatment Protocols for Yellow Leaf Disease:\nCultural Control: Use certified tissue culture seedlings (micropropagation) indexed virus-free. Hot water treatment of seed setts at 52°C for 30 minutes suppresses phytoplasma components.\nChemical Spray / Sett Treatment: Manage vector aphid Melanaphis sacchari with Imidacloprid 17.8% SL @ 0.4 ml/L or Thiamethoxam 25% WG @ 0.3 g/L.\nBiological Control: Apply bio-fertilizers (Azospirillum, Phosphobacteria) and foliar seaweed extract to enhance systemic vigor.\nRecommended Resistant Varieties: Co 0212, Co 09004, Co 86032 (moderately tolerant under balanced nutrition).",
+    "source": "TNAU Agritech Portal - Sugarcane Yellow Leaf Disease",
+    "source_url": "https://www.agritech.tnau.ac.in/crop_protection/sugarcane_diseases/sugarcane_d4.html",
+    "type": "treatment_guidelines"
+  },
+  {
+    "chunk_id": 8,
+    "disease": "Bacterial Blight",
+    "title": "TNAU: Sugarcane Bacterial Stripe / Blight & Leaf Scald",
+    "text": "TNAU: Sugarcane Bacterial Stripe / Blight & Leaf Scald\nDisease: Bacterial Blight\nDetails: Bacterial leaf blight and red stripe in sugarcane cause narrow, well-defined water-soaked stripes running parallel to the leaf veins. As the disease advances, stripes turn dark reddish-brown to maroon. Under high relative humidity and warm temperatures, bacterial ooze droplets form on the lower leaf surface. Infected stalks may suffer top rot when bacteria invade the vascular growing spindle, emitting a foul decaying odor. The disease spreads rapidly via rain splashes, wind-blown droplets, and overhead sprinkler irrigation.\nDiagnostic Symptoms: Water-soaked uniform pencil-thin stripes parallel to leaf veins; Color transition from watery yellow to dark reddish-maroon; Bacterial exudate droplets visible on leaf abaxial surface in humid mornings; Heart rot / top rot in terminal growing point",
+    "source": "TNAU Agritech Portal - Sugarcane Bacterial Diseases",
+    "source_url": "https://www.agritech.tnau.ac.in/crop_protection/sugarcane_diseases/sugarcane_d2.html",
+    "type": "symptom_description"
+  },
+  {
+    "chunk_id": 9,
+    "disease": "Bacterial Blight",
+    "title": "Bacterial Blight - Comprehensive Agronomic Management & Chemical Dosages",
+    "text": "Management and Treatment Protocols for Bacterial Blight:\nCultural Control: Avoid overhead sprinkler irrigation in fields with history of bacterial blight. Rogue out and bury diseased stools immediately. Sterilize harvesting implements with 10% sodium hypochlorite.\nChemical Spray / Sett Treatment: Foliar spray with Copper Hydroxide (2.0 g/L) or Copper Oxychloride 50% WP (2.5 g/L) combined with Streptocycline (0.1 g/L) or Agrimycin at initial disease onset.\nBiological Control: Seed treatment and foliar application of Pseudomonas fluorescens @ 2.5 kg/ha.\nRecommended Resistant Varieties: Select locally adapted resistant clones with sturdy erect foliage that sheds moisture quickly.",
+    "source": "TNAU Agritech Portal - Sugarcane Bacterial Diseases",
+    "source_url": "https://www.agritech.tnau.ac.in/crop_protection/sugarcane_diseases/sugarcane_d2.html",
+    "type": "treatment_guidelines"
+  },
+  {
+    "chunk_id": 10,
+    "disease": "Healthy",
+    "title": "TNAU: Sugarcane Healthy Foliage Architecture and Canopy Health",
+    "text": "TNAU: Sugarcane Healthy Foliage Architecture and Canopy Health\nDisease: Healthy\nDetails: Healthy sugarcane leaves feature uniform, vibrant dark green laminar tissue without chlorotic banding, necrotic lesions, pustules, or vascular discoloration. The central midrib is structurally robust, pearly white or light green with no red streaking or white transverse spots. Canopy maintenance requires balanced NPK nutrition (275:65:115 kg NPK/ha in tropical soils), adequate soil moisture, and prophylactic bio-fungicide seed treatment.\nDiagnostic Symptoms: Uniform vibrant green leaf blade without spots; Firm, uninterrupted midrib without discoloration; Absence of powdery pustules, mottling, or wilt; Optimal leaf area index (LAI 4.5 - 6.0) during grand growth stage",
+    "source": "TNAU Agritech Portal - Crop Production Principles",
+    "source_url": "https://www.agritech.tnau.ac.in/agriculture/agri_crop_sugar_sugarcane.html",
+    "type": "symptom_description"
+  },
+  {
+    "chunk_id": 11,
+    "disease": "Healthy",
+    "title": "Healthy - Comprehensive Agronomic Management & Chemical Dosages",
+    "text": "Management and Treatment Protocols for Healthy:\nCultural Control: Maintain trash mulching at 5 t/ha to conserve soil moisture. Soil test-based fertilizer application with micronutrient supplementation (Zinc sulphate @ 37.5 kg/ha, Ferrous sulphate @ 100 kg/ha).\nChemical Spray / Sett Treatment: None required. Prophylactic neem seed kernel extract (NSKE 5%) spray during peak vector season.\nBiological Control: Soil application of Azophos bio-inoculant @ 10 kg/ha to maintain root health.\nRecommended Resistant Varieties: Promote high-sugar commercial cultivars: Co 86032, Co 0212, Co 99004, CoC 24.",
+    "source": "TNAU Agritech Portal - Crop Production Principles",
+    "source_url": "https://www.agritech.tnau.ac.in/agriculture/agri_crop_sugar_sugarcane.html",
+    "type": "treatment_guidelines"
+  },
+  {
+    "chunk_id": 12,
+    "disease": "Red Rot",
+    "title": "Kaggle Agri Q&A: Identifying Red Rot vs Drought Stress in Sugarcane",
+    "text": "Kaggle Agri Q&A: Identifying Red Rot vs Drought Stress in Sugarcane\nDisease: Red Rot\nDetails: Q: My sugarcane crop leaves are turning yellow and drying from top leaves down. How do I distinguish between Red Rot and drought stress? A: In drought stress, all outer leaves dry uniformly and regain turgidity after irrigation. In Red Rot, drying begins specifically on the 3rd/4th leaf with midrib reddening and diagnostic white patches. Split open the cane stalk: if you observe alternating red and white transverse bands with an acidic fermented smell, it is definitely Red Rot. Do not flood irrigation into neighboring plots as the fungus spreads via irrigation water.\nDiagnostic Symptoms: Top leaf desiccation; White patches within red midrib lesions; Sour odor",
+    "source": "Kaggle Agricultural Pest & Disease Q&A Dataset (Sugarcane Subset)",
+    "source_url": "https://www.kaggle.com/competitions/the-uncharted-data-challenge",
+    "type": "symptom_description"
+  },
+  {
+    "chunk_id": 13,
+    "disease": "Red Rot",
+    "title": "Red Rot - Comprehensive Agronomic Management & Chemical Dosages",
+    "text": "Management and Treatment Protocols for Red Rot:\nCultural Control: Stop running runoff irrigation water from affected fields into healthy plots.\nChemical Spray / Sett Treatment: Drench root zone of surrounding plants with Carbendazim 50% WP @ 2g/L.\nBiological Control: Enrich root zone with Trichoderma viride.\nRecommended Resistant Varieties: Replant with Co 86032 in next season.",
+    "source": "Kaggle Agricultural Pest & Disease Q&A Dataset (Sugarcane Subset)",
+    "source_url": "https://www.kaggle.com/competitions/the-uncharted-data-challenge",
+    "type": "treatment_guidelines"
+  },
+  {
+    "chunk_id": 14,
+    "disease": "Rust",
+    "title": "Kaggle Agri Q&A: Controlling Severe Rust Outbreak After Monsoon Rains",
+    "text": "Kaggle Agri Q&A: Controlling Severe Rust Outbreak After Monsoon Rains\nDisease: Rust\nDetails: Q: Sugarcane leaves look orange-brown and covered with rust powder after the monsoon. What is the emergency spray protocol? A: You have common sugarcane rust triggered by persistent dew and high humidity. Immediately spray Mancozeb 75% WP @ 2.5 g/L (500-600g per 200L water per acre). Ensure good coverage under the leaf blades where pustules reside. If rust covers more than 30% leaf area, rotate with Propiconazole 25% EC (Tilt) @ 1 ml/L. Stop excessive urea top-dressing as high nitrogen aggravates rust susceptibility.\nDiagnostic Symptoms: Orange powdery spores on finger touch; Leaf scorching",
+    "source": "Kaggle Agricultural Pest & Disease Q&A Dataset (Sugarcane Subset)",
+    "source_url": "https://www.kaggle.com/competitions/the-uncharted-data-challenge",
+    "type": "symptom_description"
+  },
+  {
+    "chunk_id": 15,
+    "disease": "Rust",
+    "title": "Rust - Comprehensive Agronomic Management & Chemical Dosages",
+    "text": "Management and Treatment Protocols for Rust:\nCultural Control: Reduce nitrogen top-dressing; apply extra potassium (MOP) to toughen epidermal walls.\nChemical Spray / Sett Treatment: Spray Mancozeb @ 2.5 g/L or Propiconazole @ 1 ml/L.\nBiological Control: Spray Pseudomonas fluorescens @ 5 g/L.\nRecommended Resistant Varieties: Co 86032 is resilient.",
+    "source": "Kaggle Agricultural Pest & Disease Q&A Dataset (Sugarcane Subset)",
+    "source_url": "https://www.kaggle.com/competitions/the-uncharted-data-challenge",
+    "type": "treatment_guidelines"
+  },
+  {
+    "chunk_id": 16,
+    "disease": "Yellow Leaf Disease",
+    "title": "Kaggle Agri Q&A: Can Ratoon Crop Be Kept If Plant Crop Had Yellow Leaf Disease?",
+    "text": "Kaggle Agri Q&A: Can Ratoon Crop Be Kept If Plant Crop Had Yellow Leaf Disease?\nDisease: Yellow Leaf Disease\nDetails: Q: My plant crop sugarcane showed yellowing of midribs and stunted stalks. Can I keep the ratoon crop or should I plough out? A: Yellow Leaf Disease (SCYLV) severely intensifies in ratoon crops. Yield reductions reach 40-50% in ratoon compared to 15-20% in plant crops. If more than 20% of clumps display yellow midrib symptoms, do NOT ratoon. Plough out, burn stubble, and rotate with sunnhemp or rice. Replant with certified virus-tested tissue-culture seed cane.\nDiagnostic Symptoms: Ratoon stunting; Intense midrib yellowing",
+    "source": "Kaggle Agricultural Pest & Disease Q&A Dataset (Sugarcane Subset)",
+    "source_url": "https://www.kaggle.com/competitions/the-uncharted-data-challenge",
+    "type": "symptom_description"
+  },
+  {
+    "chunk_id": 17,
+    "disease": "Yellow Leaf Disease",
+    "title": "Yellow Leaf Disease - Comprehensive Agronomic Management & Chemical Dosages",
+    "text": "Management and Treatment Protocols for Yellow Leaf Disease:\nCultural Control: Plough out infected ratoon; crop rotation.\nChemical Spray / Sett Treatment: Imidacloprid vector management.\nBiological Control: Soil solarization and green manuring.\nRecommended Resistant Varieties: Co 0212, Co 09004.",
+    "source": "Kaggle Agricultural Pest & Disease Q&A Dataset (Sugarcane Subset)",
+    "source_url": "https://www.kaggle.com/competitions/the-uncharted-data-challenge",
+    "type": "treatment_guidelines"
+  },
+  {
+    "chunk_id": 18,
+    "disease": "Mosaic",
+    "title": "Kaggle Agri Q&A: Aphid Vector Management to Prevent Mosaic Spread",
+    "text": "Kaggle Agri Q&A: Aphid Vector Management to Prevent Mosaic Spread\nDisease: Mosaic\nDetails: Q: How do aphids transmit mosaic in sugarcane and how quickly should we spray? A: Aphids (Melanaphis sacchari, Rhopalosiphum maidis) transmit Sugarcane Mosaic Virus in a non-persistent stylet-borne manner within seconds of exploratory probing. Chemical insecticides only help if applied preventively or when colonies begin forming in leaf whorls. Spray Imidacloprid 17.8% SL @ 3 ml per 10 L water or Thiamethoxam 25% WG @ 5 g per 15 L knapsack sprayer. Simultaneously rogue infected mosaic clumps immediately.\nDiagnostic Symptoms: Mottled light/dark green patches; Aphid colonies inside leaf sheath",
+    "source": "Kaggle Agricultural Pest & Disease Q&A Dataset (Sugarcane Subset)",
+    "source_url": "https://www.kaggle.com/competitions/the-uncharted-data-challenge",
+    "type": "symptom_description"
+  },
+  {
+    "chunk_id": 19,
+    "disease": "Mosaic",
+    "title": "Mosaic - Comprehensive Agronomic Management & Chemical Dosages",
+    "text": "Management and Treatment Protocols for Mosaic:\nCultural Control: Rogue mosaic plants in early stages; destroy adjacent grassy weeds hosting aphids.\nChemical Spray / Sett Treatment: Imidacloprid 17.8% SL @ 0.3 ml/L or Thiamethoxam @ 0.3 g/L.\nBiological Control: Encourage ladybird beetles and hoverflies.\nRecommended Resistant Varieties: Co 86032.",
+    "source": "Kaggle Agricultural Pest & Disease Q&A Dataset (Sugarcane Subset)",
+    "source_url": "https://www.kaggle.com/competitions/the-uncharted-data-challenge",
+    "type": "treatment_guidelines"
+  }
+]

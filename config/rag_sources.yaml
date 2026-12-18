@@ -1,0 +1,40 @@
+version: "1.0"
+knowledge_base: "Sugarcane Pathology & Agronomic Management"
+primary_sources:
+  - id: "tnau_red_rot"
+    name: "TNAU Agritech Portal - Sugarcane Red Rot Disease"
+    url: "https://www.agritech.tnau.ac.in/crop_protection/sugarcane_diseases/sugarcane_d1.html"
+    authority: "Tamil Nadu Agricultural University (TNAU)"
+    topics: ["Colletotrichum falcatum", "Midrib lesions", "Sett treatment", "Resistant varieties", "Carbendazim"]
+
+  - id: "tnau_smut"
+    name: "TNAU Agritech Portal - Sugarcane Smut & Pokkah Boeng"
+    url: "https://www.agritech.tnau.ac.in/crop_protection/sugarcane_diseases/sugarcane_d2.html"
+    authority: "Tamil Nadu Agricultural University (TNAU)"
+    topics: ["Sporisorium scitamineum", "Fusarium moniliforme", "Whip smut", "Top rot", "Triadimefon"]
+
+  - id: "tnau_rust"
+    name: "TNAU Agritech Portal - Sugarcane Rust & Grassy Shoot"
+    url: "https://www.agritech.tnau.ac.in/crop_protection/sugarcane_diseases/sugarcane_d3.html"
+    authority: "Tamil Nadu Agricultural University (TNAU)"
+    topics: ["Puccinia melanocephala", "Uredinial pustules", "Mancozeb", "Hot water treatment"]
+
+  - id: "tnau_yellow_leaf"
+    name: "TNAU Agritech Portal - Sugarcane Yellow Leaf & Mosaic"
+    url: "https://www.agritech.tnau.ac.in/crop_protection/sugarcane_diseases/sugarcane_d4.html"
+    authority: "Tamil Nadu Agricultural University (TNAU)"
+    topics: ["SCYLV", "Aphid vector Melanaphis sacchari", "Tissue culture", "Roguing", "Imidacloprid"]
+
+  - id: "kaggle_agri_qa"
+    name: "Kaggle Agricultural Pest & Disease Q&A (Sugarcane Excerpt)"
+    url: "https://www.kaggle.com/competitions/the-uncharted-data-challenge/writeups/tamilagricultural-pest-and-disease-q-and-a-dataset"
+    authority: "Kaggle Agricultural Expert Challenge"
+    topics: ["Farmer field diagnosis", "Fungicide spray schedules", "Drip fertigation", "Intercropping"]
+
+management_principles:
+  integrated_pest_management:
+    - "Select certified disease-free setts from registered nurseries."
+    - "Carry out aerated steam therapy (AST) at 50°C for 2 hours or hot water treatment at 52°C for 30 min."
+    - "Treat setts with Carbendazim (0.1%) or Trichoderma viride bio-fungicide (4g/kg) before planting."
+    - "Practice regular roguing of infected stools and burn debris outside the field."
+    - "Avoid prolonged waterlogging and improve drainage in sugarcane furrows."

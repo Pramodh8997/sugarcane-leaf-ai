@@ -1,0 +1,78 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+build/
+develop-eggs/
+dist/*.tar.gz
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Data & Raw Large Datasets (keep sample images and corpus)
+data/raw/
+data/processed/
+*.zip
+!dist/sugarcane_leaf_ai_rag_final.zip
+
+# Large model weights (keep base checkpoints)
+*.pt
+*.bin
+*.onnx
+
+# Environment & IDE
+.env
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs & temp
+*.log
+scratch/
+# Cache
+.pytest_cache/
+
+# Large datasets
+coco_download/
+dataset/
+archive/
+backend/data/
+
+# Distribution files
+dist/
+*.zip
+
+# Large model weights
+*.pth
+*.safetensors
+*.ckpt
+
+# Backup files
+*_backup.py
+*_before_navigation.py
+
+# Environment secrets
+.env.*
+!.env.example
+
+# Unnecessary file
+/py

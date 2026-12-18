@@ -1,0 +1,101 @@
+{
+    "model": "EfficientNet-B0",
+    "num_classes": 5,
+    "classes": [
+        "Healthy",
+        "Mosaic",
+        "Red Rot",
+        "Rust",
+        "Yellow Leaf Disease"
+    ],
+    "training_images": 1615,
+    "validation_images": 345,
+    "test_images": 351,
+    "best_epoch": 35,
+    "best_validation_macro_f1": 0.950682727861544,
+    "test_accuracy": 0.9515669515669516,
+    "test_macro_f1": 0.9505206702571056,
+    "classification_report": {
+        "Healthy": {
+            "precision": 0.9701492537313433,
+            "recall": 0.9027777777777778,
+            "f1-score": 0.935251798561151,
+            "support": 72.0
+        },
+        "Mosaic": {
+            "precision": 0.8852459016393442,
+            "recall": 0.9473684210526315,
+            "f1-score": 0.9152542372881356,
+            "support": 57.0
+        },
+        "Red Rot": {
+            "precision": 0.9506172839506173,
+            "recall": 0.9746835443037974,
+            "f1-score": 0.9625,
+            "support": 79.0
+        },
+        "Rust": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 68.0
+        },
+        "Yellow Leaf Disease": {
+            "precision": 0.9459459459459459,
+            "recall": 0.9333333333333333,
+            "f1-score": 0.9395973154362416,
+            "support": 75.0
+        },
+        "accuracy": 0.9515669515669516,
+        "macro avg": {
+            "precision": 0.9503916770534501,
+            "recall": 0.9516326152935081,
+            "f1-score": 0.9505206702571056,
+            "support": 351.0
+        },
+        "weighted avg": {
+            "precision": 0.9525768491172195,
+            "recall": 0.9515669515669516,
+            "f1-score": 0.9516094577764808,
+            "support": 351.0
+        }
+    },
+    "confusion_matrix": [
+        [
+            65,
+            5,
+            0,
+            0,
+            2
+        ],
+        [
+            1,
+            54,
+            1,
+            0,
+            1
+        ],
+        [
+            1,
+            0,
+            77,
+            0,
+            1
+        ],
+        [
+            0,
+            0,
+            0,
+            68,
+            0
+        ],
+        [
+            0,
+            2,
+            3,
+            0,
+            70
+        ]
+    ],
+    "device": "cpu"
+}
